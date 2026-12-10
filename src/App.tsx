@@ -6,11 +6,9 @@ import {
   FaBriefcase,
   FaLinkedin,
   FaInstagram,
-  FaSnapchat,
   FaGithub,
   FaSpotify,
   FaDiscord,
-  FaWhatsapp,
 } from "react-icons/fa";
 import { Mail } from "lucide-react";
 
@@ -46,7 +44,6 @@ export default function App() {
         href: "https://www.instagram.com/pepijn_latour/",
         icon: <FaInstagram />,
       },
-      { id: "snapchat", text: "Snapchat", href: "https://snapchat.com/t/1PJxYLmh", icon: <FaSnapchat /> },
       { id: "github", text: "GitHub", href: "https://github.com/FiliePepijn", icon: <FaGithub /> },
       {
         id: "spotify",
@@ -56,7 +53,6 @@ export default function App() {
       },
       { id: "email", text: "E-mail", href: "mailto:Qr@Platour.net", icon: <Mail /> },
       { id: "discord", text: "Discord", href: "https://discord.com/users/FiliePepijn#0001", icon: <FaDiscord /> },
-      { id: "whatsapp", text: "WhatsApp", href: "https://wa.me/message/", icon: <FaWhatsapp /> },
     ],
     []
   );
